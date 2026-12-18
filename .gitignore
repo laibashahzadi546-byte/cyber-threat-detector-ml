@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (too large for GitHub - download links are in the README)
+cyber_ml/data/
+
+# Large trained model (GitHub rejects files over 100 MB) - retrain with train_url.py
+cyber_ml/models/url_model.joblib
+
+# Empty/junk folders
+cyber_ml/New folder/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

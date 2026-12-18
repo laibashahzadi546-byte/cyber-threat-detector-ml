@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1,Seconds
+Logistic Regression,98.45,98.09,98.94,98.52,36.98
+Random Forest,98.33,98.24,98.56,98.4,80.2
+Naive Bayes,96.62,98.8,94.67,96.69,35.32

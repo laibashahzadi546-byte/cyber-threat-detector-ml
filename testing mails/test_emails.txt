@@ -1,0 +1,11 @@
+PHISHING EMAIL 1 (expected: phishing)
+Dear customer, your account has been suspended due to unusual activity. You must verify your password and banking details immediately or your account will be permanently closed. Click here to verify now.
+
+PHISHING EMAIL 2 (expected: phishing)
+Congratulations! You have won a $1,000 gift card. To claim your prize, confirm your personal information and credit card number within 24 hours at http://free-gift-bonus.top/claim
+
+LEGITIMATE EMAIL 1 (expected: safe)
+Hi Sarah, I am attaching the notes from Tuesday's project meeting. Please review the action items and let me know if I missed anything. We will discuss the budget again at our next weekly call. Best regards, John
+
+LEGITIMATE EMAIL 2 (expected: safe)
+Hello team, the quarterly report is ready for review. Please send your comments by Friday so we can finalize it before the board meeting. Thanks, Maria

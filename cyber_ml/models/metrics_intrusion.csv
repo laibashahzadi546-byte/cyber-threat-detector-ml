@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,Seconds
+Random Forest,99.64,99.72,99.5,99.61,12.97
+Gradient Boosting,98.3,98.82,97.52,98.17,62.44
+Logistic Regression,95.22,95.44,94.23,94.83,0.72
+SVM (Linear),95.05,95.33,93.97,94.65,1.09

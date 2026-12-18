@@ -1,0 +1,14 @@
+MALICIOUS-LOOKING URLs (expected: flagged)
+http://secure-paypal.verify-account.xyz/login
+http://192.168.45.12/bank/login.php?id=verify&password=reset
+http://paypa1-security-update.com/signin?account=confirm
+http://free-gift-bonus.top/claim?user=you&token=88231
+http://google.com.evil.xyz/login          <- fake-subdomain trick, trusted-list rule must NOT trust it
+
+SAFE URLs (expected: safe)
+https://www.google.com                    <- safe by trusted-domain rule (raw ML score is a false positive)
+https://github.com/torvalds/linux
+https://en.wikipedia.org/wiki/Machine_learning
+
+DISCUSSION CASE (may be wrong - good for the limitations slide)
+https://www.bbc.com/news
